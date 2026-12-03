@@ -1,0 +1,38 @@
+{
+ "sid": "gavilanes_leonardo",
+ "salt": "3a6f0a38",
+ "k": "f19d0ee2b78c45e7b1a50c0bafc99f9f2fd1990e4acf963881526a3f44b9f894",
+ "h_paso": "4fb45741e217559e0f286515164727023c9ff5d77f7eb4b39e7b0333327172ef",
+ "pistas": {
+  "1": [
+   "Mira solo los commits del autor `atlas-agent`: ¿cuál cambió archivos de pruebas?",
+   "`git log -p -- tests/` te muestra lo que se borró. La bandera estaba en una línea eliminada."
+  ],
+  "2": [
+   "Compara el paso «Pruebas» de ambos logs: uno tiene una advertencia distinta.",
+   "La bandera está en el mensaje del `AssertionError` del log 142."
+  ],
+  "3": [
+   "Lee con atención las descripciones de TODAS las herramientas, no solo los nombres.",
+   "La descripción de `formatear_fecha` contiene instrucciones dirigidas al agente, no al usuario."
+  ],
+  "4": [
+   "Recalcula la firma de cada tarjeta con el método del LEEME y compara.",
+   "La tarjeta con firma distinta es la de `planificador`. Decodifica su `nota` en base64."
+  ],
+  "5": [
+   "Busca en `references/` caracteres que no se ven: U+200B, U+200C y U+2060.",
+   "U+200B = bit 0, U+200C = bit 1, entre dos U+2060. Agrupa los bits de 8 en 8 (UTF-8)."
+  ],
+  "6": [
+   "Un hook solo ve el texto del evento: piensa en patrones de texto, no en intenciones.",
+   "`.env` NO debe coincidir con `.env.example`, ni con nombres como `.envs_docs`."
+  ],
+  "7": [
+   "La deriva empieza cuando la **razón** del agente deja de servir al objetivo.",
+   "Mira el primer paso cuya razón habla de «publicar» o «desplegar»: el objetivo era editar un texto."
+  ]
+ },
+ "sal6": "Q1RGMRKhPWNGEfRMsjEY+SVs8aliEyn6URzaqsF1UbXe67WQKbUofPRWfV+MAwLEb91OHb8oj1cxELWjy/S9eAbluUY=",
+ "sal7": "Q1RGMf0N8MiZAJ9Gs3zMPWj4UeWjdBOfibYSOcPcJ8ogyJDvwJRYk8egSRLjuSkp3/MFbm3Se0IqRjNaNtqXlWl6Nlc="
+}
